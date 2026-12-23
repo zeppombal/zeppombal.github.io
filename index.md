@@ -3,8 +3,8 @@ layout: homepage
 ---
 
 I am a Staff Research Scientist at [Sword Health](https://swordhealth.com/), and a PhD candidate at Instituto Superior Técnico and Instituto de Telecomunicações in Lisbon, advised by Prof. André Martins and Ricardo Rei.
-I'm currently working on building frontier LLMs for healthcare with a focus on applications for mental health, and I'm particularly interested in post-training and automatic evaluation of such models.
-Previously, I worked on the development and evaluation of multilingual LLMs at Unbabel, and fairness-aware ML for fraud detection at Feedzai.
+I'm currently working on post-training and automatic evaluation of frontier LLMs for healthcare with a focus on applications in mental health.
+Previously, I worked on the post-training of multilingual LLMs at Unbabel, and fairness-aware ML for fraud detection at Feedzai.
 {: .intro}
 
 ## News
