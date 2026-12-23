@@ -2,13 +2,14 @@
 layout: homepage
 ---
 
-I am a Senior Research Scientist at [Sword Health](https://swordhealth.com/), and a PhD student at Instituto Superior Técnico and Instituto de Telecomunicações in Lisbon, advised by Prof. André Martins and Ricardo Rei.
-I'm currently working on building frontier LLMs for healthcare with a focus on applications for mental health, and I'm particularly interested in the automatic evaluation of such models.
+I am a Staff Research Scientist at [Sword Health](https://swordhealth.com/), and a PhD candidate at Instituto Superior Técnico and Instituto de Telecomunicações in Lisbon, advised by Prof. André Martins and Ricardo Rei.
+I'm currently working on building frontier LLMs for healthcare with a focus on applications for mental health, and I'm particularly interested in post-training and automatic evaluation of such models.
 Previously, I worked on the development and evaluation of multilingual LLMs at Unbabel, and fairness-aware ML for fraud detection at Feedzai.
 {: .intro}
 
 ## News
 
+- **Dec 2026** Presented our position paper, [How Should the Watchmen be Watched? Rethinking the Role of Humans in Automatic Evaluation of LLMs](https://github.com/zeppombal/auto-eval-position-paper/blob/main/paper.pdf), at the **GenAI for Health workshop @ NeurIPS 2026**. It argues that how much human effort goes into validating automatic evaluation, and what kind, should depend on how open-ended and verifiable the task is. [Prompts](https://github.com/zeppombal/auto-eval-position-paper).
 - **Oct 2026** Released [MindEval2](https://arxiv.org/abs/2610.22314), which pairs interpretable rubrics developed with clinical psychologists with a more realistic patient simulator that keeps memory across sessions. [Code and data](https://github.com/SWORDHealth/mind-eval).
 - **Apr 2026** [Self-preference bias in rubric-based evaluation](https://arxiv.org/abs/2604.06996), showing that LLM judges favor their own outputs even when rubrics are objectively verifiable, accepted at **COLM 2026**. [Code](https://github.com/zeppombal/rubric-self-preference).
 - **Nov 2025** Released [MindEval](https://arxiv.org/abs/2511.18491), a framework built with licensed clinical psychologists for evaluating LLMs in realistic, multi-turn mental health conversations, accepted at the **DAIH workshop @ COLM 2026**. Code and data are on [GitHub](https://github.com/SWORDHealth/mind-eval), and there's a [blog post with a video](https://sword.com/newsroom/sword-introduces-mindeval).
